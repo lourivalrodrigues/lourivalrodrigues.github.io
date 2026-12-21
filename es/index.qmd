@@ -131,9 +131,9 @@ Inferencia de máxima verosimilitud para regresión espacial con respuestas cens
 
 Empecé a enseñar matemáticas mientras estudiaba en la Universidad Federal de Pará, donde trabajé con estudiantes de educación básica en Brasil. Después hice la maestría y el doctorado en Matemáticas en la Universidad Estatal de Campinas (UNICAMP). Desde 2023 doy clases en la Facultad de Ciencias Naturales y Matemáticas de ESPOL, en Guayaquil, Ecuador.
 
-En Geometría Axiomática, examinamos de qué supuestos depende una demostración. En Métodos Matemáticos, usamos modelos para estudiar cómo se comporta un sistema físico. Preparo notas de clase, solucionarios y figuras interactivas para que mis estudiantes puedan volver, a su ritmo, al razonamiento detrás de cada resultado.
+Me entusiasma enseñar matemáticas. Lo que más disfruto es ver a mis estudiantes pasar de seguir un argumento a preguntarse qué ocurriría si cambiaran alguna de sus hipótesis. En Geometría Axiomática, eso puede significar volver sobre una construcción para ver de qué depende realmente una demostración. En Métodos Matemáticos, puede ser explorar cómo responde un modelo al cambiar una hipótesis sobre el sistema físico. Preparo notas de clase, solucionarios y figuras interactivas para que mis estudiantes puedan explorar esas preguntas por su cuenta. Trabajar con la selección ecuatoriana en la Olimpiada Iberoamericana de Matemática de 2023 fue otra oportunidad de enseñar a través de la resolución de problemas, en un contexto donde encontrar cómo abordar un problema desconocido importa tanto como resolverlo.
 
-Mi investigación se centra en la dinámica estocástica: cómo el azar modifica la evolución de un sistema y cómo la geometría nos ayuda a comprenderla.
+En mi investigación, estudio cómo el azar influye en la evolución de un sistema y cómo la geometría nos ayuda a describirla. En una línea de trabajo, utilizo la teoría de rough paths para estudiar flujos estocásticos y ecuaciones de fluidos. En otra, desarrollo modelos espaciales basados en ecuaciones diferenciales parciales estocásticas para datos censurados o faltantes. También trabajo en una pregunta diferente, ligada a la teoría de números: ¿qué puede revelar la topología sobre las relaciones entre las representaciones de Goldbach?
 
 [Currículum académico →](cv.qmd)
 
