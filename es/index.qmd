@@ -68,7 +68,7 @@ Análisis estocástico · Rough paths · Flujos estocásticos · SPDEs
 :::
 
 ::: {.hero-photo}
-<figure><img src="../assets/lourival-lecture.png" width="1406" height="1292" loading="eager" alt="Lourival Rodrigues de Lima durante una presentación de matemáticas"><figcaption>Durante una presentación de matemáticas.</figcaption></figure>
+<figure><img src="../assets/lourival-lecture.png" width="1406" height="1292" loading="eager" alt="Lourival Rodrigues de Lima durante una presentación de matemáticas"><figcaption>En una conferencia de matemáticas.</figcaption></figure>
 :::
 :::
 
