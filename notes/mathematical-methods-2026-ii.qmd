@@ -89,7 +89,7 @@ description: "Métodos Matemáticos para las Ciencias · Lecture notes and cours
 <h3>Lección 2 · Moving averages and a two-pulley system</h3>
 <p>Detailed solutions, Lagrangian formulation, and an interactive simulation with three masses.</p>
 <p class="meta">Material in Spanish · 2 problems · PDF and interaction</p>
-<div class="note-actions"><a class="btn-academic primary" href="lesson-2-solutions.html">Read solutions</a><a class="btn-academic" href="lesson-2-solutions.html#poleas-interactivas">Explore the pulleys</a><a class="btn-academic" href="../files/notes/lesson-2-solutions.pdf" download>PDF</a></div>
+<div class="note-actions"><a class="btn-academic primary" href="lesson-2-solutions.html">Read solutions</a><a class="btn-academic" href="lesson-2-solutions.html#poleas-interactivas">Explore the pulleys</a><a class="btn-academic" href="../files/notes/lesson-2-solutions.pdf" download>Solutions PDF</a></div>
 </div></article>
 
 </div>

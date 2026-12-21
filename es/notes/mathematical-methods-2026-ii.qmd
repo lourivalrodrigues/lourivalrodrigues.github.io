@@ -89,7 +89,7 @@ description: "Métodos Matemáticos para las Ciencias · Notas, documentos y rec
 <h3>Lección 2 · Promedio móvil y sistema de dos poleas</h3>
 <p>Soluciones detalladas, formulación lagrangiana y una simulación interactiva con tres masas.</p>
 <p class="meta">Material en español · 2 problemas · PDF e interacción</p>
-<div class="note-actions"><a class="btn-academic primary" href="lesson-2-solutions.html">Leer soluciones</a><a class="btn-academic" href="lesson-2-solutions.html#poleas-interactivas">Explorar las poleas</a><a class="btn-academic" href="../../files/notes/lesson-2-solutions.pdf" download>PDF</a></div>
+<div class="note-actions"><a class="btn-academic primary" href="lesson-2-solutions.html">Leer soluciones</a><a class="btn-academic" href="lesson-2-solutions.html#poleas-interactivas">Explorar las poleas</a><a class="btn-academic" href="../../files/notes/lesson-2-solutions.pdf" download>Solucionario PDF</a></div>
 </div></article>
 
 </div>

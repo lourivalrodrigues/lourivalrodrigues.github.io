@@ -109,21 +109,21 @@ Pedro Catuogno, Lourival Lima, Paulo Ruffino.
 ### Rough paths and Navier–Stokes
 Fluid equations under irregular perturbations and projected transport.
 
-[Explore the project →](research.qmd)
+[Explore the project →](research.qmd#rough-paths-and-navierstokes)
 :::
 
 ::: {.home-project}
 ### Goldbach and Alexandroff spaces
 Relational topology and topological characterizations associated with Goldbach representations.
 
-[Explore the project →](research.qmd)
+[Explore the project →](research.qmd#goldbach-and-alexandroff-spaces-shake-hands)
 :::
 
 ::: {.home-project}
 ### Spatial inference through SPDEs
 Likelihood-based inference for spatial regression with censored and missing responses.
 
-[Explore the project →](research.qmd)
+[Explore the project →](research.qmd#spatial-inference-through-spdes)
 :::
 :::
 
