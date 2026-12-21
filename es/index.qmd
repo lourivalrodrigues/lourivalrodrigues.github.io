@@ -62,7 +62,7 @@ Investigo la interacción entre procesos aleatorios, sistemas dinámicos y estru
 Análisis estocástico · Rough paths · Flujos estocásticos · SPDEs
 :::
 
-<div class="hero-actions"><a class="btn-academic primary" href="research.html">Investigación</a><a class="btn-academic" href="publications.html">Publicaciones</a><a class="btn-academic" href="cv.html">Currículum</a></div>
+<div class="hero-actions"><a class="btn-academic primary" href="research.html">Investigación</a><a class="btn-academic" href="publications.html">Publicaciones</a><a class="btn-academic" href="cv.html">Currículum</a><a class="btn-academic" href="notes.html">Notas de clase</a></div>
 
 <div class="academic-links"><a href="https://scholar.google.com/citations?user=jmDlcS8AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://orcid.org/0000-0001-6826-3315" target="_blank" rel="noopener noreferrer">ORCID</a><a href="mailto:lourodri@espol.edu.ec">Contacto</a></div>
 :::

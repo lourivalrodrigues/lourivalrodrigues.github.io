@@ -24,149 +24,24 @@ description: "Métodos Matemáticos para las Ciencias · Lecture notes and cours
 <div class="course-tags"><span>Lourival Rodrigues de Lima</span><span>Study notes in Spanish</span><span>Mathematical modeling</span></div>
 </header>
 
-<nav class="course-jumpnav" aria-label="Course sections"><a href="#course-notes">Lecture notes</a><a href="#course-assessments">Assessments</a><a href="#course-documents">Syllabus & documents</a><a href="#course-curiosities">Explore further</a><a href="#course-reading">Reading</a></nav>
-
-<div class="course-section-head" id="course-notes"><h2>Lecture notes</h2><span class="course-count">4 resources available</span></div>
-
+<div class="course-section-head"><h2>Academic terms</h2></div>
 <div class="course-note-list">
 <article class="course-note">
-<div class="course-note-index" aria-hidden="true">01</div>
+<div class="course-note-index" aria-hidden="true">II</div>
 <div>
-<h3>Modeling chemical transformations</h3>
-<p>Mass action, conservation, reversible and consecutive reactions, solutions, and exercises.</p>
-<p class="meta">6 pages · Section 1.2</p>
-<div class="note-actions"><a class="btn-academic primary" href="chemical-modeling.html">Read online</a><a class="btn-academic" href="../files/notes/chemical-modeling.pdf" download>Download PDF</a></div>
+<h3>2026–II</h3>
+<p class="meta">Second academic term · ESPOL</p>
+<p>Lecture notes, interactive figures, lessons, solutions, and course documents.</p>
+<div class="note-actions"><a class="btn-academic primary" href="mathematical-methods-2026-ii.html">Open 2026–II</a></div>
 </div>
 </article>
-
-<article class="course-note">
-<div class="course-note-index" aria-hidden="true">02</div>
-<div>
-<h3>Phase plane and new directions in mathematical modeling</h3>
-<p>Planar systems, stability, the pendulum, nullclines, and model extensions.</p>
-<p class="meta">19 pages · Sections 1.5–1.7</p>
-<div class="note-actions"><a class="btn-academic primary" href="phase-plane.html">Read online</a><a class="btn-academic" href="../files/notes/phase-plane.pdf" download>Download PDF</a></div>
-</div>
-</article>
-
-<article class="course-note">
-<div class="course-note-index" aria-hidden="true">03</div>
-<div>
-<h3>From second order to a first-order system</h3>
-<p>Position and velocity as state variables, illustrated by the pendulum.</p>
-<p class="meta">Short supplementary note</p>
-<div class="note-actions"><a class="btn-academic primary" href="second-order.html">Read online</a></div>
-</div>
-</article>
-
-<article class="course-note">
-<div class="course-note-index" aria-hidden="true">04</div>
-<div><h3>Transport equations · Chapter 2</h3>
-<p>Reynolds transport, conservation, advection, characteristics and shocks. Topics and notation follow Witelski and Bowen.</p>
-<p class="meta">Spanish notes · 3 interactive figures · Exercises 2.1–2.15</p>
-<div class="note-actions"><a class="btn-academic primary" href="transport-chapter-2.html">Read online</a><a class="btn-academic" href="../files/notes/transport-chapter-2.pdf" download>Download PDF</a></div>
-</div></article>
-
-
 </div>
 
-<div class="course-guidance"><p><strong>How to use these notes.</strong> They include topics beyond those already covered in class. Prioritize the material discussed with the lecturer. Notation is defined in each document; please report errors or unclear explanations.</p></div>
-
-<div class="course-section-head" id="course-assessments"><h2>Assessments and solutions</h2><span class="course-count">Lecciones 1–2 available</span></div>
-
-<div class="course-note-list">
-<article class="course-note">
-<div class="course-note-index" aria-hidden="true">L1</div>
-<div>
-<h3>Lección 1 · Pendulum, stability, and chemical reaction</h3>
-<p>A 100-point assessment, detailed solutions, and an interactive pendulum with phase and energy plots.</p>
-<p class="meta">Material in Spanish · 3 exercises · 2 PDFs</p>
-<div class="note-actions"><a class="btn-academic" href="lesson-1.html">Read assessment</a><a class="btn-academic primary" href="lesson-1-solutions.html">Read solutions</a><a class="btn-academic" href="lesson-1-solutions.html#pendulo-interactivo">Explore the pendulum</a></div>
-<div class="note-actions"><a class="btn-academic" href="../files/notes/lesson-1.pdf" download>Assessment PDF</a><a class="btn-academic" href="../files/notes/lesson-1-solutions.pdf" download>Solutions PDF</a></div>
-</div>
-</article>
-<article class="course-note"><div class="course-note-index" aria-hidden="true">L2</div><div>
-<h3>Lección 2 · Moving averages and a two-pulley system</h3>
-<p>Detailed solutions, Lagrangian formulation, and an interactive simulation with three masses.</p>
-<p class="meta">Material in Spanish · 2 problems · PDF and interaction</p>
-<div class="note-actions"><a class="btn-academic primary" href="lesson-2-solutions.html">Read solutions</a><a class="btn-academic" href="lesson-2-solutions.html#poleas-interactivas">Explore the pulleys</a><a class="btn-academic" href="../files/notes/lesson-2-solutions.pdf" download>PDF</a></div>
-</div></article>
-
-</div>
-
-<div class="course-section-head" id="course-documents"><h2>Syllabus & documents</h2></div>
-
-<div class="course-docs">
-<article class="course-doc">
-<span class="course-status pending">To be added</span>
-<h3>Syllabus</h3>
-<p>The syllabus PDF will be added here when available. For now, the policies document describes the course structure.</p>
-
-</article>
-
-<article class="course-doc">
-<span class="course-status">Available document</span>
-<h3>Policies and weekly plan</h3>
-<p>Document prepared in September 2026: objectives, weekly planning, assessment, and study guidance.</p>
-<div class="note-actions"><a class="btn-academic primary" href="../files/courses/mathematical-methods-policies.pdf" target="_blank" rel="noopener">Open PDF</a><a class="btn-academic" href="../files/courses/mathematical-methods-policies.pdf" download>Download</a></div>
-</article>
-
-</div>
-
-<details>
-<summary>View the topic outline</summary>
-
-The available course documents list these units:
-
-
-1. Introduction to mathematical models
-2. Classical models and applications
-3. Variational methods
-4. Analytical solution methods for partial differential equations
-
-</details>
-
-<p class="meta">Dates, assignment instructions, submissions, and course updates are communicated through ESPOL’s virtual learning environment.</p>
-
-<div class="course-section-head" id="course-curiosities"><h2>Explore further</h2></div>
-
-<div class="course-curiosities">
-<details>
-<summary>Conservation can simplify the equations</summary>
-
-In a reversible reaction $A \rightleftharpoons B$, at constant volume, with no inflow or outflow and a one-to-one conversion, the total concentration $a(t)+b(t)$ is constant.
-
-This lets us express one variable in terms of the other and reduce the number of independent equations. Before solving, look for conserved quantities.
-
-<p class="curiosity-link"><a href="chemical-modeling.html">Read the chemical-reactions note →</a></p>
-</details>
-
-<details>
-<summary>Why does a second-order equation need two initial conditions?</summary>
-
-For an equation $x^{\prime\prime}=f(t,x,x^\prime)$, set $v=x^\prime$ to obtain $x^\prime=v$, $v^\prime=f(t,x,v)$. The state contains **position and velocity**.
-
-For the pendulum, the initial angle alone is insufficient: different initial velocities give different motions. Under the usual existence and uniqueness conditions, both data determine the local solution.
-
-<p class="curiosity-link"><a href="second-order.html">See the transformation step by step →</a></p>
-</details>
-
-<details>
-<summary>The same pendulum, two descriptions</summary>
-
-The ideal model uses $\sin\theta$. Near the downward vertical, $\sin\theta\approx\theta$ when the angle is measured in radians. This yields a useful linear model for small oscillations.
-
-At larger amplitudes, the approximation loses accuracy. The phase plane helps compare trajectories and identify when the nonlinear model is needed.
-
-<p class="curiosity-link"><a href="phase-plane.html">Study the pendulum in the phase plane →</a></p>
-</details>
-
-</div>
-
-<div class="course-section-head" id="course-reading"><h2>Reading</h2></div>
-
-<div class="course-reference">
-<p><strong>Witelski, T.; Bowen, M. (2015).</strong><br><em>Methods of Mathematical Modelling: Continuous Systems and Differential Equations.</em> Springer.</p>
-<p class="meta">Source textbook for the Mathematical Methods for the Sciences notes.</p>
-</div>
+<nav class="course-jumpnav" aria-label="2026–II">
+<a id="course-notes" href="mathematical-methods-2026-ii.html#course-notes">Lecture notes</a>
+<a id="course-assessments" href="mathematical-methods-2026-ii.html#course-assessments">Assessments</a>
+<a id="course-documents" href="mathematical-methods-2026-ii.html#course-documents">Syllabus & documents</a>
+<a id="course-curiosities" href="mathematical-methods-2026-ii.html#course-curiosities">Explore further</a>
+<a id="course-reading" href="mathematical-methods-2026-ii.html#course-reading">Reading</a>
+</nav>
 <nav class="course-footnav" aria-label="Other courses"><a href="../notes.html">← All courses</a><a href="axiomatic-geometry.html">Geometría Axiomática →</a></nav>
