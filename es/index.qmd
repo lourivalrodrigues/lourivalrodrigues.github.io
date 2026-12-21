@@ -129,7 +129,11 @@ Inferencia de máxima verosimilitud para regresión espacial con respuestas cens
 
 ## Acerca de mí
 
-Soy profesor de Matemáticas en la Facultad de Ciencias Naturales y Matemáticas de ESPOL. Obtuve mi maestría y doctorado en Matemática en la Universidade Estadual de Campinas (UNICAMP), después de cursar mis estudios de grado en la Universidade Federal do Pará.
+Empecé a enseñar matemáticas mientras estudiaba en la Universidad Federal de Pará, donde trabajé con estudiantes de educación básica en Brasil. Después hice la maestría y el doctorado en Matemáticas en la Universidad Estatal de Campinas (UNICAMP). Desde 2023 doy clases en la Facultad de Ciencias Naturales y Matemáticas de ESPOL, en Guayaquil, Ecuador.
+
+En Geometría Axiomática, examinamos de qué supuestos depende una demostración. En Métodos Matemáticos, usamos modelos para estudiar cómo se comporta un sistema físico. Preparo notas de clase, solucionarios y figuras interactivas para que mis estudiantes puedan volver, a su ritmo, al razonamiento detrás de cada resultado.
+
+Mi investigación se centra en la dinámica estocástica: cómo el azar modifica la evolución de un sistema y cómo la geometría nos ayuda a comprenderla.
 
 [Currículum académico →](cv.qmd)
 

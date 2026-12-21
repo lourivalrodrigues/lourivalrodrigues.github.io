@@ -129,7 +129,11 @@ Likelihood-based inference for spatial regression with censored and missing resp
 
 ## About me
 
-I teach mathematics at ESPOL's Faculty of Natural Sciences and Mathematics. I obtained my master's degree and doctorate in Mathematics at Universidade Estadual de Campinas (UNICAMP), following undergraduate studies at Universidade Federal do Pará.
+I began teaching mathematics while studying at the Federal University of Pará, working with school students in Brazil. I went on to earn a master’s degree and a PhD in mathematics at the University of Campinas (UNICAMP). Since 2023, I have taught at ESPOL’s Faculty of Natural Sciences and Mathematics in Guayaquil, Ecuador.
+
+In Axiomatic Geometry, we look closely at which assumptions a proof depends on. In Mathematical Methods, we use models to study how a physical system behaves. I prepare lecture notes, worked solutions, and interactive figures so students can revisit the reasoning behind a result at their own pace.
+
+My research focuses on stochastic dynamics: how randomness shapes the way systems evolve, and how geometry helps us understand that evolution.
 
 [Academic CV →](cv.qmd)
 
