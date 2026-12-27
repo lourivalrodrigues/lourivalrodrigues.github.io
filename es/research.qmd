@@ -18,6 +18,7 @@ Mi área principal de investigación comprende sistemas dinámicos estocásticos
 - **EDP estocásticas:** preguntas analíticas sobre sistemas con perturbaciones aleatorias.
 - **Procesos de Lévy y control estocástico:** dinámica con saltos y problemas de optimización.
 - **Topología y relaciones:** construcciones topológicas inducidas por acciones de grupos y relaciones binarias.
+- **Estadística espacial:** inferencia basada en verosimilitud para datos espaciales con respuestas censuradas y faltantes.
 
 ## Proyectos actuales
 

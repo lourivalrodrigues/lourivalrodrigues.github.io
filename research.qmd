@@ -18,6 +18,7 @@ My main research area is stochastic dynamical systems, stochastic flows, and the
 - **Stochastic PDEs:** analytical questions for systems subject to random perturbations.
 - **Lévy processes and stochastic control:** dynamics with jumps and optimization problems.
 - **Topology and relations:** topological constructions induced by group actions and binary relations.
+- **Spatial statistics:** likelihood-based inference for spatial data with censored and missing responses.
 
 ## Current projects
 
