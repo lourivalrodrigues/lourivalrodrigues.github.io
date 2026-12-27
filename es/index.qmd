@@ -102,7 +102,7 @@ Pedro Catuogno, Lourival Lima, Paulo Ruffino.
 
 [Todas las publicaciones y preprints →](publications.qmd)
 
-## Proyectos actuales
+## Proyectos seleccionados
 
 ::: {.project-grid}
 ::: {.home-project}
@@ -126,6 +126,8 @@ Inferencia de máxima verosimilitud para regresión espacial con respuestas cens
 [Conoce el proyecto →](research.qmd#inferencia-espacial-mediante-spde)
 :::
 :::
+
+[Todos los proyectos actuales →](research.qmd#proyectos-actuales)
 
 ## Acerca de mí
 

@@ -102,7 +102,7 @@ Pedro Catuogno, Lourival Lima, Paulo Ruffino.
 
 [All publications and preprints →](publications.qmd)
 
-## Current projects
+## Selected projects
 
 ::: {.project-grid}
 ::: {.home-project}
@@ -126,6 +126,8 @@ Likelihood-based inference for spatial regression with censored and missing resp
 [Explore the project →](research.qmd#spatial-inference-through-spdes)
 :::
 :::
+
+[All current projects →](research.qmd#current-projects)
 
 ## About me
 
