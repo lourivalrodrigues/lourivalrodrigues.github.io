@@ -62,13 +62,13 @@ Investigo la interacción entre procesos aleatorios, sistemas dinámicos y estru
 Análisis estocástico · Rough paths · Flujos estocásticos · SPDEs
 :::
 
-<div class="hero-actions"><a class="btn-academic primary" href="research.html">Investigación</a><a class="btn-academic" href="publications.html">Publicaciones</a><a class="btn-academic" href="cv.html">Currículum</a></div>
+<div class="hero-actions"><a class="btn-academic primary" href="research.html">Investigación</a><a class="btn-academic" href="publications.html">Publicaciones</a><a class="btn-academic" href="cv.html">Currículum</a><a class="btn-academic" href="notes.html">Notas de clase</a></div>
 
 <div class="academic-links"><a href="https://scholar.google.com/citations?user=jmDlcS8AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://orcid.org/0000-0001-6826-3315" target="_blank" rel="noopener noreferrer">ORCID</a><a href="mailto:lourodri@espol.edu.ec">Contacto</a></div>
 :::
 
 ::: {.hero-photo}
-<figure><img src="../assets/lourival-lecture.png" width="1406" height="1292" loading="eager" alt="Lourival Rodrigues de Lima durante una presentación de matemáticas"><figcaption>Durante una presentación de matemáticas.</figcaption></figure>
+<figure><img src="../assets/lourival-lecture.png" width="1406" height="1292" loading="eager" alt="Lourival Rodrigues de Lima durante una presentación de matemáticas"><figcaption>En una conferencia</figcaption></figure>
 :::
 :::
 
@@ -109,27 +109,31 @@ Pedro Catuogno, Lourival Lima, Paulo Ruffino.
 ### Rough paths y Navier–Stokes
 Ecuaciones de fluidos con perturbaciones irregulares y transporte proyectado.
 
-[Conoce el proyecto →](research.qmd)
+[Conoce el proyecto →](research.qmd#rough-paths-y-navierstokes)
 :::
 
 ::: {.home-project}
 ### Goldbach y espacios de Alexandroff
 Topología relacional y caracterizaciones topológicas asociadas a representaciones de Goldbach.
 
-[Conoce el proyecto →](research.qmd)
+[Conoce el proyecto →](research.qmd#goldbach-and-alexandroff-spaces-shake-hands)
 :::
 
 ::: {.home-project}
 ### Inferencia espacial mediante SPDE
 Inferencia de máxima verosimilitud para regresión espacial con respuestas censuradas y faltantes.
 
-[Conoce el proyecto →](research.qmd)
+[Conoce el proyecto →](research.qmd#inferencia-espacial-mediante-spde)
 :::
 :::
 
 ## Acerca de mí
 
-Soy profesor de Matemáticas en la Facultad de Ciencias Naturales y Matemáticas de ESPOL. Obtuve mi maestría y doctorado en Matemática en la Universidade Estadual de Campinas (UNICAMP), después de cursar mis estudios de grado en la Universidade Federal do Pará.
+Empecé a enseñar matemáticas mientras estudiaba en la Universidad Federal de Pará, donde trabajé con estudiantes de educación básica en Brasil. Después hice la maestría y el doctorado en Matemáticas en la Universidad Estatal de Campinas (UNICAMP). Desde 2023 doy clases en la Facultad de Ciencias Naturales y Matemáticas de ESPOL, en Guayaquil, Ecuador.
+
+Me entusiasma enseñar matemáticas. Lo que más disfruto es ver a mis estudiantes pasar de seguir un argumento a preguntarse qué ocurriría si cambiaran alguna de sus hipótesis. En Geometría Axiomática, eso puede significar volver sobre una construcción para ver de qué depende realmente una demostración. En Métodos Matemáticos, puede ser explorar cómo responde un modelo al cambiar una hipótesis sobre el sistema físico. Preparo notas de clase, solucionarios y figuras interactivas para que mis estudiantes puedan explorar esas preguntas por su cuenta. Trabajar con la selección ecuatoriana en la Olimpiada Iberoamericana de Matemática de 2023 fue otra oportunidad de enseñar a través de la resolución de problemas, en un contexto donde encontrar cómo abordar un problema desconocido importa tanto como resolverlo.
+
+En mi investigación, estudio cómo el azar influye en la evolución de un sistema y cómo la geometría nos ayuda a describirla. En una línea de trabajo, utilizo la teoría de rough paths para estudiar flujos estocásticos y ecuaciones de fluidos. En otra, desarrollo modelos espaciales basados en ecuaciones diferenciales parciales estocásticas para datos censurados o faltantes. También trabajo en una pregunta diferente, ligada a la teoría de números: ¿qué puede revelar la topología sobre las relaciones entre las representaciones de Goldbach?
 
 [Currículum académico →](cv.qmd)
 
