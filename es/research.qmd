@@ -32,6 +32,8 @@ Estudio de una topología relacional de Alexandroff sobre los enteros pares, con
 
 Desarrollo de una metodología de máxima verosimilitud para regresión espacial con respuestas censuradas y faltantes. El enfoque utiliza una representación SPDE del campo gaussiano latente y una aproximación mediante un campo aleatorio de Markov gaussiano. La estimación combina un algoritmo EM de aproximación estocástica con operaciones de matrices dispersas. El proyecto incluye estudios de simulación y una aplicación a datos de carbono orgánico del suelo.
 
+El proyecto comenzó en ESPOL en 2024.
+
 ### Topología de accesibilidad de Markov
 **The Markov Accessibility Topology and its Probabilistic Structure**, con Jorge Vielma.
 

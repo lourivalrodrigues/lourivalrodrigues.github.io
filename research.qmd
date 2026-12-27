@@ -32,6 +32,8 @@ A relational Alexandroff topology on the even integers, constructed from Goldbac
 
 A likelihood-based methodology for spatial regression with censored and missing responses. The approach uses an SPDE representation of the latent Gaussian field and an approximation by a Gaussian Markov random field. Estimation combines a stochastic approximation EM-type algorithm with sparse matrix computations. The project includes simulation studies and an application to soil organic carbon data.
 
+The project began at ESPOL in 2024.
+
 ### Markov accessibility topology
 **The Markov Accessibility Topology and its Probabilistic Structure**, with Jorge Vielma.
 
