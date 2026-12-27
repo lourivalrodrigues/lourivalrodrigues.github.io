@@ -3,6 +3,9 @@ title: Research
 toc: true
 description: Academic website of Lourival Rodrigues de Lima.
 ---
+<style>
+html { scroll-padding-top: 7rem; }
+</style>
 
 ::: {.language-link}
 [Español](es/research.html)

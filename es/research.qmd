@@ -3,6 +3,9 @@ title: Investigación
 toc: true
 description: Sitio académico de Lourival Rodrigues de Lima.
 ---
+<style>
+html { scroll-padding-top: 7rem; }
+</style>
 
 ::: {.language-link}
 [English](../research.html)
